@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Home Page
+{% endblock %}
+
+
+{% block content %}
+
+{% if request.user.is_authenticated %}
+    <h2>Welcome {{ request.user.username }}, Login Success</h2>
+{% else %}
+    <h2>Press the Login button or <a href="{% url 'login' %}">here</a> to log-into the system</h2>
+{% endif %}
+
+<h2>Auth status: {{request.user.is_authenticated}}</h2>
+<br>
+<br>
+<p>
+    Depending on the Auth status, you will be seeing login/logout button at the top right.
+    <br>
+    <br>
+    Login: &nbsp&nbsp&nbspTo continue login
+    <br>
+    Logout: To sign out of the application
+</p>
+{% endblock %}

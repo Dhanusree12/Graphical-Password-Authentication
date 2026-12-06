@@ -1,0 +1,13 @@
+env/
+env_new/
+.venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+mail_info.py
+.env
+.env.*
+staticfiles/
+media/
+.DS_Store
+graphical_pwd_auth/settings_backup.py
